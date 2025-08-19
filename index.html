@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finanzas Pareja</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <h1>📱 Finanzas Pareja</h1>
+    <div id="auth-section">
+      <h2>Iniciar Sesión</h2>
+      <input type="email" id="email" placeholder="Correo">
+      <input type="password" id="password" placeholder="Contraseña">
+      <button id="login">Ingresar</button>
+      <button id="register">Registrar</button>
+    </div>
+
+    <div id="main-app" style="display:none;">
+      <h2>Hola, <span id="user-name"></span></h2>
+      <button id="add-expense">➕ Agregar Gasto</button>
+      <button id="view-summary">📊 Ver Resumen</button>
+      <button id="logout">🚪 Cerrar Sesión</button>
+
+      <div id="form-expense" style="display:none;">
+        <input type="text" id="category" placeholder="Categoría (ej. Comida)">
+        <input type="text" id="detail" placeholder="Detalle (ej. Tacos)">
+        <input type="number" id="amount" placeholder="Monto">
+        <button id="save-expense">Guardar</button>
+      </div>
+
+      <div id="summary" style="display:none;">
+        <h3>Resumen de Gastos</h3>
+        <ul id="expense-list"></ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
